@@ -1,0 +1,8 @@
+.idea/
+.vscode/
+.DS_Store
+# Local Netlify folder
+.netlify
+dist
+node_modules
+.env
